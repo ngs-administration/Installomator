@@ -4,6 +4,7 @@
 4kvideodownloader
 4kvideodownloaderplus
 8x8
+aapconfigurationhelper
 abetterfinderattributes7
 abetterfinderrename11
 abetterfinderrename12
@@ -25,6 +26,7 @@ adobedigitaleditions
 adobereaderdc
 adobereaderdc-install
 adobereaderdc-update
+aegisub
 affinityapp
 affinitydesigner2
 affinityphoto2
@@ -33,6 +35,7 @@ aftermath
 aircall
 airflow
 airserver
+airstats
 airtable
 airtame
 airtamepkg
@@ -88,6 +91,7 @@ archaeology
 archimate
 archiwareb2go
 archiwarepst
+arctic
 arduinoide
 arq7
 arturiamcc
@@ -109,7 +113,9 @@ automounter
 autopkgr
 avertouch
 aviatrix
+awdlguard
 awork
+awscli2
 awsvpnclient
 axurerp10
 azuredatastudio
@@ -126,6 +132,7 @@ bbedit
 bbeditpkg
 beamstudio
 beekeeperstudio
+beeperdesktop
 betterdisplay
 bettershot
 bettertouchtool
@@ -196,6 +203,7 @@ charles
 chatgpt
 chatgptclassic
 chatwork
+checkpointsase
 chemdoodle
 chemdoodle2d
 chemdoodle3d
@@ -262,11 +270,13 @@ cluefull
 cmake
 cocoapods
 coconutbattery
-code42
 codemeter
 coderunner
 codex
 colourcontrastanalyser
+comet
+comfyui
+commandpost
 conductor
 connectfonts
 container
@@ -303,7 +313,6 @@ dcp-o-matic
 dcp-o-matic2
 dcpomatic
 dcpomatic2
-debookee
 decimatorucp
 dedoose
 deepl
@@ -329,7 +338,10 @@ discordcanary
 diskdrill
 diskspace
 displaylinkmanager
+displaynote
 docker
+dockersbx
+dockside
 dockutil
 doctolib
 domzilla-caffeine
@@ -366,6 +378,8 @@ eclipsetemurin21
 eclipsetemurin25
 eclipsetemurin8
 ecosiabrowser
+editready
+edits
 editshare-connect
 editshare-flowstory
 egnyte
@@ -376,15 +390,18 @@ elasticvue
 element
 elevate24
 elgatocamerahub
+elgatostreamdeck
+elgatostudio
 elgatowavelink
+emacs
 emdash
 enpass
 enteauth
 epicgameslauncher
+epidemicsound
 eposconnect
 epsonprintlayout
 escrowbuddy
-eshareosx
 espanso
 etrecheck
 etssecurebrowser
@@ -398,7 +415,6 @@ exifrenamer
 exocharts
 expressvpn
 extensisconnect
-facebookmessenger
 fantastical
 fastscripts
 fathom
@@ -413,6 +429,8 @@ filemakerpro
 filemakerpro20
 filemakerpro21
 filemakerpro22
+filemakerpro26
+fileopen
 filmlab
 finalcutprocontent
 finaldraft11
@@ -440,6 +458,7 @@ focusritecontrol2
 fontagent10
 fontbase
 fontexplorer
+foolcat
 forel
 fork
 foxitpdfeditor
@@ -449,6 +468,7 @@ freeplane
 front
 fsmonitor
 fujifilmwebcam
+fxfactory
 garminaviationdatabasemanager
 garminbasecamp
 garminexpress
@@ -458,6 +478,7 @@ gather2
 gathertown
 gdevelop
 geneiousprime
+genesyscloud
 gentilhomme
 gephi
 gfxcardstatus
@@ -481,6 +502,7 @@ goland
 golang
 googleadseditor
 googlechrome
+googlechromecanary
 googlechromeenterprise
 googlechromepkg
 googledrive
@@ -504,14 +526,18 @@ grandperspective
 granola
 graphicconverter10
 grasshopper
+grokbot
+grokbuild
 grooveomnidialerenterpriseedition
 guardianbrowser
 guardlydata
 gyazo
 gyazogif
+hammerspoon
 hancock
 handbrake
 handy
+harmonysase
 harper
 hazel
 headlamp
@@ -521,7 +547,6 @@ hmavpn
 homebrew
 homerow
 hoppscotch
-horos
 hot
 houdahspot
 hpclick
@@ -536,7 +561,7 @@ hyper
 i1profiler
 ibarcoder
 ibmaspera
-ibmasperaconnect
+ibmdatashift
 ibmnotifier
 ice
 icons
@@ -549,6 +574,7 @@ ilok
 imageoptim
 imazing3
 imazingprofileeditor
+incidentio
 inetclearreportsdesigner
 infinitealgebra1
 infinitealgebra2
@@ -560,6 +586,7 @@ infiniteprecalculus
 inkscape
 inmusicsoftwarecenter
 insomnia
+insta360studio
 installomator
 installomator_theile
 installomatormate
@@ -571,9 +598,10 @@ ipswupdater
 ipvisionconnect
 iriunwebcam
 isadora
-island
+isixdicomviewer
 istatmenus
 iterm2
+itspaint
 itsycal
 izotopeproductportal
 jabradirect
@@ -622,10 +650,12 @@ jumpdesktop
 jumper
 jupyterlab
 kaleidoscope
+kalturacapture
 kap
 karabinerelements
 kdrive
 keepassxc
+keepercommander
 keeperpasswordmanager
 keepingyouawake
 keka
@@ -637,6 +667,7 @@ keyshot12
 keyshot2024
 keystoreexplorer
 kicad
+kilobat
 kimplusclientmodul
 kiro
 kirocli
@@ -649,6 +680,7 @@ korgsoftwarepass
 krisp
 krita
 labchartreader8
+labellive
 lastpass
 lastpassdesktop
 latexit
@@ -656,6 +688,7 @@ launchbar
 launchcontrol
 lcadvancedvpnclient
 ledgerwallet
+leexi
 lens
 levelscreenrecorder
 lexarrecoverytool
@@ -670,8 +703,10 @@ lightburn
 lightkey
 linear
 linearmouse
+littlekeebo
 livereplayer
 lmstudio
+lockdownbrowser
 logighub
 logioptions
 logitechghub
@@ -699,6 +734,7 @@ macfuse
 macoslaps
 macpass
 macports
+macsfancontrol
 macshot
 mactex
 mactexbasic
@@ -707,6 +743,7 @@ mactracker
 macusb
 macvector
 magicbullet
+magictoolbox
 magnolia
 mailmate
 mailtooutlook
@@ -724,6 +761,7 @@ maxcycling74
 maxonapp
 maxqda24
 maxqda26
+mdmreportingtool
 mdmwatchdog
 meetingbar
 meistertask
@@ -738,6 +776,7 @@ microsoftazurestorageexplorer
 microsoftcompanyportal
 microsoftdefender
 microsoftdefenderatp
+microsoftdotnetsdk10
 microsoftedge
 microsoftedgebeta
 microsoftedgeconsumerstable
@@ -841,14 +880,13 @@ nexusshell
 nodejs
 nodejslts
 nomachine
-nomad
-nomadlogin
 nordlayer
 nordvpn
 notion
 notioncalendar
 nova
 nps-santa
+npssanta
 npssantafull
 nudge
 nudgesuite
@@ -864,11 +902,13 @@ obsbotwebcam
 obsidian
 obsioscamera
 odrive
+offshoot
 oktaverify
 ollama
 omnidisksweeper
 omnifocus3
 omnifocus4
+omnigent
 omnigraffle6
 omnigraffle7
 omnioutliner5
@@ -890,10 +930,10 @@ openvpnconnect
 openvpnconnectv3
 openworkenterprise
 opera
+operagx
 oraclesqldeveloper
 orbstack
 orcaslicer
-origin
 orion
 orkadesktop
 osquery
@@ -902,6 +942,7 @@ ottomatic
 outputarcade
 outputhub
 outset
+outsystemsservicestudio
 overflow
 overlord
 owncloud
@@ -918,11 +959,13 @@ patchomator
 pcoipclient
 pdfexpert
 pdfsam
+perimeter81
 pgadmin4
 phoenixcode
 pika
 pingplotter
 pinta
+pique
 pitch
 plantronicshub
 platypus
@@ -938,6 +981,7 @@ pop
 popsql
 portingkit
 postgresapp
+postlab
 postman
 powermonitor
 pppcutility
@@ -950,6 +994,7 @@ privileges
 privileges2
 processing3
 processing4
+proclaim
 proctortrack
 projectplace
 promiseutility
@@ -968,6 +1013,7 @@ pulsar
 pycharmce
 pymol
 python
+qfinderpro
 qgis-pr
 qgisltr
 qlab
@@ -982,12 +1028,17 @@ rancherdesktop
 rapidapi
 rawtherapee
 raycast
+realvncconnect
+realvncconnect8
 realvncondemandassist
 realvncserver
 reaper
+recordist
 rectangle
 redcanarymacmonitor
+redcinexpro
 redgiant
+redisinsight
 redshift
 redshiftlite
 reflector4
@@ -1006,10 +1057,12 @@ rhino7
 rhino8
 ricohpsprinters
 ricohtheta
+rightfont
 ringcentralapp
 ringcentralclassicapp
 ringcentralmeetings
 ringcentralphone
+rive
 riversidestudio
 rocket
 rocketchat
@@ -1042,7 +1095,9 @@ scribus
 scrollreverser
 sdnotary
 sdnotary2
+seconddisplay
 secretive
+securecrt
 selfcontrol
 sequelace
 sequelpro
@@ -1055,7 +1110,7 @@ sidekick
 sigil
 signal
 signiantapp
-silentknight
+silentknight3
 silnite
 sipgateclinq
 sirimote
@@ -1087,6 +1142,7 @@ snowflakecoco
 snowflakeodbc
 soapuiopensource
 sococo
+softphoneapple
 softubecentral
 solstice
 sonicpi
@@ -1112,6 +1168,7 @@ sqlprostudio
 sshfs
 stackfield
 starface10x
+starface11x
 starface90x
 starface91x
 stats
@@ -1126,11 +1183,14 @@ subethaedit
 sublimemerge
 sublimetext
 suitestudio
+sumb
+sunsama
 supercollider
 superhuman
 superwhisper
 supportapp
 surfdrive
+surfstage
 suspiciouspackage
 swiftdialog
 swiftpkgcli
@@ -1166,11 +1226,11 @@ teamviewerqs
 teamviewerqscustom
 teamwire
 techsmithaudiate
-techsmithcapture
 teladocproviderinstaller
 telegram
 tembo
 tencentmeeting
+tentaclesyncstudio
 termius
 tesseraremote
 testnav
@@ -1187,6 +1247,7 @@ thinlincclient
 thirdpartypatcher
 thonny
 thoriumreader
+threatdragon
 thunderbird
 thunderbird_intl
 thunderbirdesr
@@ -1201,6 +1262,7 @@ toonboomharmonypremium2024
 toonboomharmonypremium2025
 toonboomstoryboardpro2024
 toonboomstoryboardpro2025
+toonboomstoryboardpro2027
 topazgigapixel
 topazgigapixelai
 topazphoto
@@ -1212,6 +1274,7 @@ torbrowser
 tortalk_en
 tortalk_se
 touchdesigner
+tourboxconsole
 tower
 transfer
 transmit5
@@ -1251,7 +1314,6 @@ veracrypt
 veracrypt-fuse-t
 veracrypt-macfuse
 vernierspectralanalysis
-vfx
 viennaassistant
 vimcal
 virtualbox
@@ -1268,11 +1330,13 @@ vlc
 vmwarefusion
 vmwarehorizonclient
 vncconnect
+vocevistapro
 vocevistavideopro
 vonagebusiness
 vorssaint
 vpntracker365
 vscodium
+vuescan
 vuescanintel
 vuescanuni
 vysor
